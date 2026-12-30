@@ -1,3 +1,3 @@
 # first-repository
 this is my first repository on github
-author - Lucky kumari
+author - Lucky kumari WCE
